@@ -1,0 +1,44 @@
+/* Chapter layouts share the atlas palette and typography. */
+.snapshot{grid-template-columns:minmax(9rem,1fr) minmax(0,5fr)}
+.snapshot dl{grid-template-columns:repeat(4,minmax(0,1fr))}
+.snapshot dd{font-size:clamp(1.8rem,3.8vw,4rem)}
+.exhibit-entry{display:flex;flex-wrap:wrap;gap:.45rem 1.3rem;padding-block:.85rem;border-bottom:1px solid var(--rule)}
+.exhibit-entry span,.exhibit-subtitle{color:var(--muted);font-size:.9rem}
+.exhibit-entry a{color:var(--indigo);text-underline-offset:.22em}
+.exhibit-subtitle{margin:.15rem 0 .8rem;font-weight:600}
+.exhibit-lead{max-width:62ch}
+.exhibit-group-title{margin-top:2rem;border-top:1px solid var(--rule);padding-top:1.15rem}
+.exhibit-details{border-block:1px solid var(--rule);margin-block:1.3rem}
+.exhibit-details>summary{padding:.8rem .55rem;color:var(--indigo);font-weight:700;cursor:pointer}
+.exhibit-details[open]>summary{margin-bottom:.85rem;background:var(--alternate)}
+.visual-box[id],.exhibit-details[id]{scroll-margin-top:calc(var(--nav-height) + .75rem)}
+#diversity .chart-legend{border-block:1px solid var(--rule);padding:.55rem 0}
+.exhibit-classification{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem;list-style:none;padding:0}
+.exhibit-classification li{border-top:2px solid var(--accent);padding-top:.5rem;font-size:.84rem}
+.exhibit-classification img{display:block;margin-bottom:.25rem}
+#geography [data-chart="county-map"]{border-top:3px solid var(--green)}
+#timeline [data-chart="annual"]{border-inline-start:3px solid var(--gold)}
+#fingerprints [data-chart="county-radar"]{border-top:3px solid var(--indigo)}
+#fingerprints [data-chart="shannon"]{margin-top:1.85rem}
+#words [data-chart="word-cloud"]{background:var(--sheet);border-inline:0}
+#perspectives .extension-cloud-box{border-top:2px solid var(--indigo)}
+#perspectives .extension-keywords:nth-child(2){border-top-color:var(--green)}
+#beyond .extension-card{border-left:1px solid var(--rule)}
+#archive #archive-results{border-top:2px solid var(--rule)}
+#findings .research-finding{border-inline:0}
+#about .research-block{max-width:74rem}
+.workflow-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem}
+.workflow-paths>div{border-top:2px solid var(--indigo);padding:.65rem 0}
+.workflow-paths>div+div{border-top-color:var(--green)}
+.workflow-paths .research-workflow{display:block;padding-inline-start:0;list-style:none;margin-bottom:0}
+.workflow-paths .research-workflow li{padding:.3rem .6rem;min-height:0;border-bottom:1px solid var(--rule)}
+.workflow-paths .research-workflow li::before{display:inline-block;margin-inline-end:.55em}
+.workflow-paths .research-workflow li::after{display:none}
+.workflow-merge{border-left:3px solid var(--gold);padding:.55rem .9rem;background:var(--sheet)}
+@media(max-width:850px){.snapshot{grid-template-columns:1fr}}
+@media(max-width:600px){
+ .snapshot dl,.exhibit-classification{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .exhibit-entry{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .exhibit-entry span{grid-column:1/-1}
+ .workflow-paths{grid-template-columns:1fr;gap:.65rem}
+}

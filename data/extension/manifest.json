@@ -1,0 +1,105 @@
+{
+  "files": [
+    {
+      "file": "two_perspectives.json",
+      "sha256": "9709e78eaad95ceeaa6fdb90be733576ef9b835ce09891570c30adcb727895eb"
+    },
+    {
+      "file": "beyond_the_register.json",
+      "sha256": "26e756cee3719febddff9d27fe2b0ab4a5e9a408aece565e1055388d1e725354"
+    }
+  ],
+  "sources": [
+    {
+      "title": "國家文化記憶庫／民俗與宗教",
+      "provider": "國立臺灣歷史博物館",
+      "count": 7832,
+      "unit": "素材列",
+      "url": "https://data.gov.tw/en/datasets/139286",
+      "dates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "license": "政府資料開放授權條款第 1 版，另查各筆文字／圖像標示"
+    },
+    {
+      "title": "國家文化記憶庫／藝術與人文",
+      "provider": "國立臺灣歷史博物館",
+      "count": 7625,
+      "unit": "素材列",
+      "url": "https://data.gov.tw/dataset/139285",
+      "dates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "license": "政府資料開放授權條款第 1 版，另查各筆文字／圖像標示"
+    },
+    {
+      "title": "國家文化記憶庫／族群與語言",
+      "provider": "國立臺灣歷史博物館",
+      "count": 2248,
+      "unit": "素材列",
+      "url": "https://data.gov.tw/dataset/139289",
+      "dates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "license": "政府資料開放授權條款第 1 版，另查各筆文字／圖像標示"
+    },
+    {
+      "title": "民俗圖像及後設等資料",
+      "provider": "客家委員會客家文化發展中心",
+      "count": 30,
+      "unit": "素材列",
+      "url": "https://data.gov.tw/dataset/177349",
+      "dates": [
+        "2026-12-12"
+      ],
+      "license": "政府資料開放授權條款第 1 版，以後設匯出為查核範圍"
+    },
+    {
+      "title": "雲林縣文化資產審議會決議",
+      "provider": "雲林縣政府",
+      "count": 1,
+      "unit": "份會議紀錄",
+      "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTE05bm056ys5LiA5qyh5a%2Bp6K2w5pyD5pyD6K2w57SA6YyE57ay6Lev5YWs5ZGK54mI5a6a5qGILnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDIyL3JlbGZpbGUvOTc4My81NzI1MzUvMTNkZjMyMGYtZTVkMi00MmJhLTkwMWMtNmYzOWM5NjIyNTNmLnBkZg%3D%3D#page=1",
+      "dates": [
+        "2026-12-12"
+      ],
+      "license": "會議決議供佐證，附件其他權利與個資仍須查核"
+    },
+    {
+      "title": "雲林縣虎尾中元文化祭列冊消息",
+      "provider": "雲林縣政府",
+      "count": 1,
+      "unit": "則消息",
+      "url": "https://content.yunlin.gov.tw/News_Content.aspx?n=1438&s=560752",
+      "dates": [
+        "2026-12-12"
+      ],
+      "license": "政務消息作查核佐證，照片及全文再利用待確認"
+    },
+    {
+      "title": "雲林縣虎尾中元文化祭審查進度",
+      "provider": "雲林縣政府",
+      "count": 1,
+      "unit": "則消息",
+      "url": "https://dsh.yunlin.gov.tw/News_Content.aspx?n=7200&s=602655",
+      "dates": [
+        "2026-12-13"
+      ],
+      "license": "政務消息作查核佐證，照片及全文再利用待確認"
+    },
+    {
+      "title": "臺中市外埔文史與境",
+      "provider": "臺中市政府",
+      "count": 1,
+      "unit": "份地方調查",
+      "url": "https://www.taichung.gov.tw/media/268051/411015245971.pdf#page=108",
+      "dates": [
+        "2026-12-12"
+      ],
+      "license": "地方文化調查文字供研究閱讀，書籍全文及照片再利用權利待確認"
+    }
+  ]
+}

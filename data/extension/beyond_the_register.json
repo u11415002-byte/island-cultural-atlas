@@ -1,0 +1,902 @@
+{
+  "snapshot_case_count": 649,
+  "counts": [
+    {
+      "status": "possible_match",
+      "label": "找到可能對應的官方個案",
+      "count": 27
+    },
+    {
+      "status": "related_review",
+      "label": "找到相關文化但仍待確認",
+      "count": 75
+    },
+    {
+      "status": "no_clear_match",
+      "label": "尚未找到明確登錄對應",
+      "count": 322
+    },
+    {
+      "status": "insufficient",
+      "label": "資訊不足或不適合比對",
+      "count": 17256
+    }
+  ],
+  "unit": "外部文化紀錄（含個別地方行政佐證）",
+  "cards": [
+    {
+      "id": "hakka:thcdc-gstf-109054_cwt0029-0001",
+      "title": "佳和宮農曆七月豎路燈",
+      "summary": "佳和宮於農曆七月前豎路燈。普查記錄擲筊請示、設供及以燈光引路的信仰意涵。",
+      "category": "folk_customs",
+      "counties": [],
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=218&XML_ID=66",
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "平安",
+        "農曆"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_xht0235",
+      "title": "二湖庄三官大帝千秋收冬戲",
+      "summary": "西湖鄉二湖庄將三官大帝千秋祭典與收冬平安戲結合，並邀請各地伯公參與酬神。",
+      "category": "folk_customs",
+      "counties": [
+        "苗栗縣"
+      ],
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=10248",
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "伯公",
+        "信仰",
+        "大帝",
+        "平安",
+        "祭典",
+        "酬神"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_xht0236",
+      "title": "三湖庄收冬衍慶",
+      "summary": "三湖庄的收冬活動由早期店仔街的零工戲發展，後來結合在地宮廟與伯公信仰。",
+      "category": "folk_customs",
+      "counties": [
+        "苗栗縣"
+      ],
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=10250",
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "伯公",
+        "大帝",
+        "民俗",
+        "酬神"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_xht0247",
+      "title": "鴨母坑庄三官大帝千秋收冬戲",
+      "summary": "金獅村與龍洞村輪流選爐主供奉三官爐。收冬時由地方分工集資並辦理民俗活動。",
+      "category": "folk_customs",
+      "counties": [
+        "苗栗縣"
+      ],
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=10255",
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "伯公",
+        "供奉",
+        "地方",
+        "民俗",
+        "酬神"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "hakka:thcdc-gstf-110034_ced0001",
+      "title": "二十張犁打晃槓仔",
+      "summary": "普查將正月打鞦韆習俗與二十張犁水蛇穴傳說相連，記錄活動及地方對其意義的說法。",
+      "category": "folk_customs",
+      "counties": [],
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=216&XML_ID=20621",
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "地區",
+        "平安",
+        "習俗",
+        "鞦韆"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109098_xpt1024",
+      "title": "顯伯公做元宵戲",
+      "summary": "新埔顯伯公的元宵戲源於地方早年的慶節活動。社區安排演戲時間，使它與街上其他活動錯開。",
+      "category": "folk_customs",
+      "counties": [
+        "新竹縣"
+      ],
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=218&XML_ID=20779",
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "伯公",
+        "元宵",
+        "地方",
+        "時間",
+        "農曆"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_hpd0002",
+      "title": "烏石坑烏寶宮義民爺聖誕慶典",
+      "summary": "烏石坑聚落在烏寶宮祭祀義民爺，於農曆七月義民爺誕辰舉辦慶典。",
+      "category": "folk_customs",
+      "counties": [],
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=20642",
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "信仰",
+        "儀式",
+        "媽祖",
+        "神明",
+        "祭祀",
+        "農曆",
+        "進香"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "evidence:yunlin_huwei",
+      "title": "虎尾中元文化祭",
+      "summary": "虎尾各普度區合辦開香及中元祭儀。縣府公開紀錄可依日期追查列冊與後續審查進度。",
+      "category": "folk_customs",
+      "counties": [
+        "雲林縣"
+      ],
+      "source_url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=602655&sms=9662",
+      "provider": "雲林縣政府文化觀光處",
+      "text_license": "fact_summary_only",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "地方",
+        "普度",
+        "祭壇"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核",
+      "dated_evidence": [
+        {
+          "kind": "tracking_decision",
+          "date": null,
+          "notice_date": "2025-09-08",
+          "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTE05bm056ys5LiA5qyh5a%2Bp6K2w5pyD5pyD6K2w57SA6YyE57ay6Lev5YWs5ZGK54mI5a6a5qGILnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDIyL3JlbGZpbGUvOTc4My81NzI1MzUvMTNkZjMyMGYtZTVkMi00MmJhLTkwMWMtNmYzOWM5NjIyNTNmLnBkZg%3D%3D#page=1",
+          "note": "會議紀錄載維持列冊追蹤。日期以新聞發佈作該階段對照，不推定決議會議當日。"
+        },
+        {
+          "kind": "review_in_progress_report",
+          "date": "2026-08-13",
+          "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=602655&sms=9662",
+          "note": "新聞指出已完成列冊追蹤，持續辦理相關審查。"
+        }
+      ]
+    },
+    {
+      "id": "evidence:taichung_waipu",
+      "title": "外埔七庄迎王爺",
+      "summary": "臺中外埔地方調查記錄七庄輪值奉祀與迎王遶境。市府已公告列入預定會議的列冊追蹤報告議程。",
+      "category": "folk_customs",
+      "counties": [
+        "臺中市"
+      ],
+      "source_url": "https://www.tchac.taichung.gov.tw/information?pid=8077&uid=3",
+      "provider": "臺中市文化資產處",
+      "text_license": "fact_summary_only",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在本次 649 筆官方案號快照尚無足以對應的紀錄。",
+      "related_official_ids": [],
+      "keywords": [
+        "地方",
+        "民俗",
+        "王爺"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核",
+      "dated_evidence": [
+        {
+          "kind": "local_investigation",
+          "date": null,
+          "url": "https://www.taichung.gov.tw/media/268051/411015245971.pdf#page=108",
+          "note": "地方文史資料描述輪值、迎王與相關祭儀。"
+        },
+        {
+          "kind": "scheduled_agenda",
+          "date": "2026-12-18",
+          "notice_date": "2026-12-10",
+          "url": "https://www.tchac.taichung.gov.tw/information?pid=8077&uid=3",
+          "note": "議程列列冊追蹤報告案，資料狀態為預定。"
+        }
+      ]
+    },
+    {
+      "id": "tcmb:17552",
+      "title": "東莒熾坪境福德宮擺暝祭典",
+      "summary": "記憶庫素材記述東莒福德宮的擺暝習俗，含食福和遶境等活動，可與馬祖擺暝相關官方紀錄並讀。",
+      "category": "folk_customs",
+      "counties": [
+        "連江縣"
+      ],
+      "source_url": "https://cmsdb.culture.tw/event/7EB11551-BC63-41CE-9007-43E216F7B95D",
+      "provider": "連江縣政府文化處",
+      "text_license": "OGDL",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "related_review",
+      "status_label": "找到相關文化但仍待確認",
+      "reason": "比對出可供查讀的相似線索，仍須核對是否指向同一文化實踐。",
+      "related_official_ids": [
+        "20091230000001",
+        "20190807000001"
+      ],
+      "keywords": [
+        "供奉",
+        "元宵",
+        "大帝",
+        "廟宇",
+        "民俗",
+        "祭典",
+        "農曆"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "tcmb:102218",
+      "title": "花蓮勝安宮王母娘娘遶境活動",
+      "summary": "記憶庫素材記述花蓮勝安宮王母娘娘的遶境歷程與隊伍，官方名錄中也有同名個案可以回查。",
+      "category": "folk_customs",
+      "counties": [
+        "花蓮縣"
+      ],
+      "source_url": "https://cmsdb.culture.tw/place/A623E173-9D3B-41AA-8E1B-33B0E450A4E8",
+      "provider": "花蓮縣文化局",
+      "text_license": "CC0",
+      "source_attribution": "依官方原始資料整理短摘要",
+      "status": "possible_match",
+      "status_label": "找到可能對應的官方個案",
+      "reason": "名稱及其他線索可回查下列官方案號。",
+      "related_official_ids": [
+        "20130717000001"
+      ],
+      "keywords": [
+        "信仰",
+        "儀式",
+        "地區",
+        "平安"
+      ],
+      "review": "來源描述已逐筆核對，全面的個案對應仍待查核"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109054_nptu0002",
+      "title": "黎明村玄武宮中元普渡",
+      "summary": "普查記錄黎明村玄武宮及其中元普渡活動。玄武宮由原來的北極殿重建而來，主祀玄天上帝。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=218&XML_ID=20435",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在指定快照尚無足以對應的官方案號。",
+      "related_official_ids": [],
+      "keywords": [
+        "儀式",
+        "地區",
+        "地方",
+        "平安",
+        "普渡",
+        "祭典",
+        "祭壇",
+        "農曆"
+      ],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-110034_ced0003",
+      "title": "集福宮平安戲閹雞比賽",
+      "summary": "集福宮的謝平安戲期間，聚落居民宴請親友，廟方另辦大閹雞比賽，作為地方酬神活動的一環。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=20488",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在指定快照尚無足以對應的官方案號。",
+      "related_official_ids": [],
+      "keywords": [
+        "伯公",
+        "平安",
+        "農曆"
+      ],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_hpd0001",
+      "title": "烏石坑烏寶宮媽祖聖誕慶典",
+      "summary": "普查記錄烏寶宮在媽祖聖誕前往笨港口港口宮進香，並於聚落舉行祈安遶境。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=20641",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在指定快照尚無足以對應的官方案號。",
+      "related_official_ids": [],
+      "keywords": [
+        "媽祖",
+        "平安",
+        "祭典",
+        "祭祀",
+        "農曆",
+        "進香",
+        "酬神"
+      ],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_hpd0004",
+      "title": "南勢福山宮三山國王聖誕慶典",
+      "summary": "福山宮主祀三山國王。誕辰期間廟內舉辦慶祝活動，由管理委員分組輪值準備。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=20644",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "related_review",
+      "status_label": "找到相關文化但仍待確認",
+      "reason": "有文化脈絡上的相似線索，仍須查核是否對應同一實踐。",
+      "related_official_ids": [
+        "20180726000006"
+      ],
+      "keywords": [],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_hpd0005",
+      "title": "中坑坪正月半新丁粄",
+      "summary": "中坑坪伯公廟在元宵節舉辦拜新丁與賽大粄，讓社區以年節食品及儀式共同慶祝。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=218&XML_ID=20645",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "related_review",
+      "status_label": "找到相關文化但仍待確認",
+      "reason": "有文化脈絡上的相似線索，仍須查核是否對應同一實踐。",
+      "related_official_ids": [
+        "20181109000005"
+      ],
+      "keywords": [],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109098_xpt1025",
+      "title": "新民伯公下做元宵戲",
+      "summary": "新民里福德宮遷址重建後，居民開始籌辦元宵戲，延續地方在元宵節聚集看戲的方式。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=218&XML_ID=20778",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "insufficient",
+      "status_label": "資訊不足或不適合比對",
+      "reason": "已核對素材描述，現有識別或地理線索仍不足以完成官方案號比對。",
+      "related_official_ids": [],
+      "keywords": [],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109098_xpt1026",
+      "title": "新埔媽婆廟迎媽祖婆",
+      "summary": "普查記錄新埔與天宮的媽祖婆巡行，以及春節前往嘉義北港朝天宮謁祖的地方傳統。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=20777",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "insufficient",
+      "status_label": "資訊不足或不適合比對",
+      "reason": "已核對素材描述，現有識別或地理線索仍不足以完成官方案號比對。",
+      "related_official_ids": [],
+      "keywords": [],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_hpd0003",
+      "title": "南勢福山宮犒將",
+      "summary": "福山宮的犒將在固定農曆日舉行，社區以祭禮感謝守護聚落的神將。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=20643",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "insufficient",
+      "status_label": "資訊不足或不適合比對",
+      "reason": "已核對素材描述，現有識別或地理線索仍不足以完成官方案號比對。",
+      "related_official_ids": [],
+      "keywords": [],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_xht0239",
+      "title": "西湖五龍宮天上聖母北港進香遶境",
+      "summary": "五龍宮前往北港進香，回庄遶境時邀請其他地方宮廟共襄酬神戲與祭禮。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=10252",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "insufficient",
+      "status_label": "資訊不足或不適合比對",
+      "reason": "已核對素材描述，現有識別或地理線索仍不足以完成官方案號比對。",
+      "related_official_ids": [],
+      "keywords": [],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "hakka:thcdc-gstf-109091_xht0360",
+      "title": "法龍寺圓堂評大雞",
+      "summary": "法龍寺於圓堂期間舉辦評大雞，地方農家參與競賽，並將閹雞用於酬謝神明。",
+      "category": "folk_customs",
+      "counties": [],
+      "provider": "客家委員會客家文化發展中心",
+      "text_license": "OGDL",
+      "source_url": "https://hch.hakka.gov.tw/archivedetailshare.asp?ID=3&SID=217&XML_ID=10377",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "insufficient",
+      "status_label": "資訊不足或不適合比對",
+      "reason": "已核對素材描述，現有識別或地理線索仍不足以完成官方案號比對。",
+      "related_official_ids": [],
+      "keywords": [],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "tcmb:29692",
+      "title": "結頭份歌仔戲文化節",
+      "summary": "記憶庫素材記述宜蘭員山結頭份的歌仔戲活動，也留下地方對早年農閒彈唱的說法。",
+      "category": "performing_arts",
+      "counties": [
+        "宜蘭縣"
+      ],
+      "provider": "宜蘭縣政府文化局",
+      "text_license": "CC0",
+      "source_url": "https://cmsdb.culture.tw/event/9DEB94EE-1E20-4879-AD6A-229DAC6BABF8",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "no_clear_match",
+      "status_label": "尚未找到明確登錄對應",
+      "reason": "在指定快照尚無足以對應的官方案號。",
+      "related_official_ids": [],
+      "keywords": [
+        "地方",
+        "戲曲",
+        "社區"
+      ],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    },
+    {
+      "id": "tcmb:102261",
+      "title": "噶瑪蘭香蕉絲編織工藝",
+      "summary": "記憶庫素材介紹噶瑪蘭族以香蕉絲編織的工藝，從纖維處理談到編織，並保留其在地方傳承中的脈絡。",
+      "category": "crafts",
+      "counties": [],
+      "provider": "花蓮縣文化局",
+      "text_license": "CC0",
+      "source_url": "https://cmsdb.culture.tw/place/806DDF03-8652-43A0-A609-B9391A444BE4",
+      "source_attribution": "依來源機關公開摘要整理",
+      "status": "possible_match",
+      "status_label": "找到可能對應的官方個案",
+      "reason": "名稱及其他線索可回查下列官方案號。",
+      "related_official_ids": [
+        "20151026000005",
+        "20210521000002"
+      ],
+      "keywords": [],
+      "review": "已核對原始摘要及來源，沿用第 8.2 階段的比對狀態"
+    }
+  ],
+  "filters": {
+    "categories": [
+      {
+        "code": "folk_customs",
+        "name": "民俗"
+      },
+      {
+        "code": "performing_arts",
+        "name": "傳統表演藝術"
+      },
+      {
+        "code": "crafts",
+        "name": "傳統工藝"
+      }
+    ],
+    "counties": [
+      "宜蘭縣",
+      "新竹縣",
+      "臺中市",
+      "花蓮縣",
+      "苗栗縣",
+      "連江縣",
+      "雲林縣"
+    ]
+  },
+  "extended_cloud": {
+    "words": [
+      {
+        "term": "農曆",
+        "tf": 10,
+        "df": 6,
+        "df_share": 0.46153846153846156
+      },
+      {
+        "term": "地方",
+        "tf": 6,
+        "df": 6,
+        "df_share": 0.46153846153846156
+      },
+      {
+        "term": "平安",
+        "tf": 6,
+        "df": 6,
+        "df_share": 0.46153846153846156
+      },
+      {
+        "term": "伯公",
+        "tf": 11,
+        "df": 5,
+        "df_share": 0.38461538461538464
+      },
+      {
+        "term": "酬神",
+        "tf": 4,
+        "df": 4,
+        "df_share": 0.3076923076923077
+      },
+      {
+        "term": "民俗",
+        "tf": 3,
+        "df": 3,
+        "df_share": 0.23076923076923078
+      },
+      {
+        "term": "祭典",
+        "tf": 3,
+        "df": 3,
+        "df_share": 0.23076923076923078
+      },
+      {
+        "term": "地區",
+        "tf": 4,
+        "df": 2,
+        "df_share": 0.15384615384615385
+      },
+      {
+        "term": "祭壇",
+        "tf": 4,
+        "df": 2,
+        "df_share": 0.15384615384615385
+      },
+      {
+        "term": "大帝",
+        "tf": 3,
+        "df": 2,
+        "df_share": 0.15384615384615385
+      },
+      {
+        "term": "媽祖",
+        "tf": 3,
+        "df": 2,
+        "df_share": 0.15384615384615385
+      },
+      {
+        "term": "信仰",
+        "tf": 2,
+        "df": 2,
+        "df_share": 0.15384615384615385
+      },
+      {
+        "term": "儀式",
+        "tf": 2,
+        "df": 2,
+        "df_share": 0.15384615384615385
+      },
+      {
+        "term": "祭祀",
+        "tf": 2,
+        "df": 2,
+        "df_share": 0.15384615384615385
+      },
+      {
+        "term": "進香",
+        "tf": 2,
+        "df": 2,
+        "df_share": 0.15384615384615385
+      },
+      {
+        "term": "普渡",
+        "tf": 6,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "元宵",
+        "tf": 5,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "社區",
+        "tf": 3,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "戲曲",
+        "tf": 2,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "普度",
+        "tf": 2,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "供奉",
+        "tf": 1,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "時間",
+        "tf": 1,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "王爺",
+        "tf": 1,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "神明",
+        "tf": 1,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "習俗",
+        "tf": 1,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      },
+      {
+        "term": "鞦韆",
+        "tf": 1,
+        "df": 1,
+        "df_share": 0.07692307692307693
+      }
+    ],
+    "documents": 13,
+    "document_ids": [
+      "hakka:thcdc-gstf-109054_cwt0029-0001",
+      "hakka:thcdc-gstf-109091_xht0235",
+      "hakka:thcdc-gstf-109091_xht0236",
+      "hakka:thcdc-gstf-109091_xht0247",
+      "hakka:thcdc-gstf-110034_ced0001",
+      "hakka:thcdc-gstf-109098_xpt1024",
+      "hakka:thcdc-gstf-109091_hpd0002",
+      "evidence:yunlin_huwei",
+      "evidence:taichung_waipu",
+      "hakka:thcdc-gstf-109054_nptu0002",
+      "hakka:thcdc-gstf-110034_ced0003",
+      "hakka:thcdc-gstf-109091_hpd0001",
+      "tcmb:29692"
+    ],
+    "index": {
+      "平安": [
+        "hakka:thcdc-gstf-109054_cwt0029-0001",
+        "hakka:thcdc-gstf-109091_xht0235",
+        "hakka:thcdc-gstf-110034_ced0001",
+        "hakka:thcdc-gstf-109054_nptu0002",
+        "hakka:thcdc-gstf-110034_ced0003",
+        "hakka:thcdc-gstf-109091_hpd0001"
+      ],
+      "農曆": [
+        "hakka:thcdc-gstf-109054_cwt0029-0001",
+        "hakka:thcdc-gstf-109098_xpt1024",
+        "hakka:thcdc-gstf-109091_hpd0002",
+        "hakka:thcdc-gstf-109054_nptu0002",
+        "hakka:thcdc-gstf-110034_ced0003",
+        "hakka:thcdc-gstf-109091_hpd0001"
+      ],
+      "伯公": [
+        "hakka:thcdc-gstf-109091_xht0235",
+        "hakka:thcdc-gstf-109091_xht0236",
+        "hakka:thcdc-gstf-109091_xht0247",
+        "hakka:thcdc-gstf-109098_xpt1024",
+        "hakka:thcdc-gstf-110034_ced0003"
+      ],
+      "信仰": [
+        "hakka:thcdc-gstf-109091_xht0235",
+        "hakka:thcdc-gstf-109091_hpd0002"
+      ],
+      "大帝": [
+        "hakka:thcdc-gstf-109091_xht0235",
+        "hakka:thcdc-gstf-109091_xht0236"
+      ],
+      "祭典": [
+        "hakka:thcdc-gstf-109091_xht0235",
+        "hakka:thcdc-gstf-109054_nptu0002",
+        "hakka:thcdc-gstf-109091_hpd0001"
+      ],
+      "酬神": [
+        "hakka:thcdc-gstf-109091_xht0235",
+        "hakka:thcdc-gstf-109091_xht0236",
+        "hakka:thcdc-gstf-109091_xht0247",
+        "hakka:thcdc-gstf-109091_hpd0001"
+      ],
+      "民俗": [
+        "hakka:thcdc-gstf-109091_xht0236",
+        "hakka:thcdc-gstf-109091_xht0247",
+        "evidence:taichung_waipu"
+      ],
+      "供奉": [
+        "hakka:thcdc-gstf-109091_xht0247"
+      ],
+      "地方": [
+        "hakka:thcdc-gstf-109091_xht0247",
+        "hakka:thcdc-gstf-109098_xpt1024",
+        "evidence:yunlin_huwei",
+        "evidence:taichung_waipu",
+        "hakka:thcdc-gstf-109054_nptu0002",
+        "tcmb:29692"
+      ],
+      "地區": [
+        "hakka:thcdc-gstf-110034_ced0001",
+        "hakka:thcdc-gstf-109054_nptu0002"
+      ],
+      "習俗": [
+        "hakka:thcdc-gstf-110034_ced0001"
+      ],
+      "鞦韆": [
+        "hakka:thcdc-gstf-110034_ced0001"
+      ],
+      "元宵": [
+        "hakka:thcdc-gstf-109098_xpt1024"
+      ],
+      "時間": [
+        "hakka:thcdc-gstf-109098_xpt1024"
+      ],
+      "儀式": [
+        "hakka:thcdc-gstf-109091_hpd0002",
+        "hakka:thcdc-gstf-109054_nptu0002"
+      ],
+      "媽祖": [
+        "hakka:thcdc-gstf-109091_hpd0002",
+        "hakka:thcdc-gstf-109091_hpd0001"
+      ],
+      "神明": [
+        "hakka:thcdc-gstf-109091_hpd0002"
+      ],
+      "祭祀": [
+        "hakka:thcdc-gstf-109091_hpd0002",
+        "hakka:thcdc-gstf-109091_hpd0001"
+      ],
+      "進香": [
+        "hakka:thcdc-gstf-109091_hpd0002",
+        "hakka:thcdc-gstf-109091_hpd0001"
+      ],
+      "普度": [
+        "evidence:yunlin_huwei"
+      ],
+      "祭壇": [
+        "evidence:yunlin_huwei",
+        "hakka:thcdc-gstf-109054_nptu0002"
+      ],
+      "王爺": [
+        "evidence:taichung_waipu"
+      ],
+      "普渡": [
+        "hakka:thcdc-gstf-109054_nptu0002"
+      ],
+      "戲曲": [
+        "tcmb:29692"
+      ],
+      "社區": [
+        "tcmb:29692"
+      ]
+    },
+    "basis": "限於已經逐筆查讀、適合公開且尚無明確對應的代表性描述。公開卡片另有其他狀態。"
+  },
+  "limitation": "本次快照比對僅提供查讀線索。不同素材或案號可能指向同一文化實踐；歷史列冊需依證據日期閱讀。",
+  "official_snapshot_dates": [
+    "2026-12-11"
+  ],
+  "flow": {
+    "raw_tabular_rows": 17735,
+    "unique_tabular_rows": 17678,
+    "tabular_valid": 17658,
+    "tabular_relevant": 517,
+    "compared_rows": 424,
+    "local_evidence": 2
+  },
+  "official_case_labels": {
+    "20151026000005": "噶瑪蘭香蕉絲編織工藝",
+    "20210521000002": "噶瑪蘭族ni tenunan tu benina香蕉絲織布",
+    "20130717000001": "花蓮勝安宮王母娘娘遶境活動",
+    "20091230000001": "馬祖擺暝祭",
+    "20180726000006": "海豐迓男孫燈",
+    "20181109000005": "瀰濃永安庄伯公福廠入年駕祭典",
+    "20190807000001": "馬祖擺暝"
+  }
+}

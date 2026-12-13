@@ -1,0 +1,30 @@
+
+.research-intro,.research-block{margin-block:2rem 2.8rem}
+.research-intro>p,.research-block>p,.research-finding p,.research-finding li{max-width:66ch}
+.research-questions{padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.6rem}
+.research-questions li{border-top:1px solid var(--rule);min-width:0}
+.research-questions a{display:flex;align-items:baseline;gap:.65rem;padding:.65rem .05rem}
+.research-questions span,.research-finding .eyebrow{color:var(--red);font-weight:700}
+.chapter-reading{margin:0 0 1.25rem;border-left:2px solid var(--gold);padding:.15rem 0 .15rem 1rem;max-width:67ch}
+.chapter-next{margin-block:.6rem}
+.research-findings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 2rem}
+.research-finding{border-top:2px solid var(--indigo);padding:1rem 0;min-width:0}
+.research-finding h3{margin-top:.45rem;font-size:clamp(1.33rem,2.8vw,1.9rem)}
+.research-finding li{margin:.45rem 0;font-variant-numeric:tabular-nums}
+.research-finding details{margin-top:.5rem}
+.research-block{border-top:1px solid var(--rule);padding-top:1.3rem;scroll-margin-top:calc(var(--nav-height) + 18px)}
+.policy-list{display:grid;grid-template-columns:minmax(10rem,1fr) minmax(0,3fr);gap:.7rem 1.1rem}
+.policy-list dt{font-weight:700;color:var(--indigo)}
+.policy-list dd{max-width:66ch}
+.source-register{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.3rem}
+.source-register li{border-top:1px solid var(--rule);padding:.75rem 0}
+.source-register p{margin-top:.25rem;overflow-wrap:anywhere}
+.research-workflow{counter-reset:process;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;list-style:none;padding:0}
+.research-workflow li{counter-increment:process;border-top:2px solid var(--gold);padding:.5rem;background:var(--sheet)}
+.research-workflow li::before{content:counter(process,decimal-leading-zero);display:block;color:var(--red);font-weight:700}
+#methods-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.7rem;margin-top:.7rem}
+@media(max-width:760px){
+ .research-questions,.research-findings,.policy-list,.source-register,#methods-list{grid-template-columns:minmax(0,1fr)}
+ .research-workflow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .policy-list dd{margin-bottom:.5rem}
+}

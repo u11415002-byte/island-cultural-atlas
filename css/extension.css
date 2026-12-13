@@ -1,0 +1,63 @@
+/* 延伸展區共用原站色彩、文字與典藏卡片。 */
+.extension-cloud-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,2vw,1.8rem);align-items:start;margin-block:1rem}
+.extension-cloud-box{min-width:0;max-width:100%;margin:0;background:var(--paper)}
+.extension-cloud-box h3{font-size:clamp(1.1rem,1.8vw,1.5rem)}
+.extension-cloud-pair .word-cloud{height:645px;background:var(--sheet)}
+.extension-cloud-pair[data-top="10"] .word-cloud{height:380px}
+.extension-cloud-pair[data-top="20"] .word-cloud{height:475px}
+.extension-cloud-pair[data-top="50"] .word-cloud{height:830px}
+.extension-cloud-box .state{font-size:.88rem;margin:.5rem 0;min-height:1.6em}
+.extension-cloud-box .table-wrap{max-width:100%;overflow-x:auto}
+.extension-cloud-box th{white-space:nowrap}
+.extension-block{margin-block:1.7rem 2.45rem}
+.extension-block>h3{margin-bottom:.55rem}
+.extension-controls{align-items:end;margin:.6rem 0 1rem}
+.extension-controls label{display:grid;gap:.2rem;min-width:0}
+.extension-controls :is(select,input){width:100%;max-width:100%}
+.extension-three,.extension-status-grid,.extension-flow{display:grid;gap:.8rem}
+.extension-three{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:.65rem}
+.extension-keywords{border-top:2px solid var(--gold);padding-top:.6rem;min-width:0}
+.extension-keywords h4{margin-bottom:.4rem}
+.extension-chips{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:0;padding:0}
+.extension-chips li{background:var(--sheet);border:1px solid var(--rule);padding:.15rem .45rem}
+.extension-observations li{margin-bottom:.35rem}
+.extension-flow{grid-template-columns:repeat(4,minmax(0,1fr));padding:0;list-style:none;margin:.8rem 0}
+.extension-flow li{display:grid;gap:.35rem;align-content:start;border-top:2px solid var(--indigo);padding:.7rem;background:var(--sheet)}
+.extension-flow strong,.extension-status-grid dd{font:750 clamp(1.45rem,3vw,2.25rem)/1 var(--numbers);color:var(--indigo)}
+.extension-status-grid{grid-template-columns:repeat(4,minmax(0,1fr));margin:.6rem 0 1rem}
+.extension-status-grid>div{display:grid;align-content:start;gap:.5rem;border-top:2px solid var(--rule);padding:.65rem}
+.extension-status-grid dd{margin:0}
+.extension-status-grid dt,.extension-flow span{font-size:.88rem}
+.extension-status{width:fit-content;margin-block:.45rem;padding:.1rem .5rem;border-left:2px solid var(--gold);background:var(--alternate);font-size:.84rem;font-weight:650}
+.extension-card{min-width:0;background:var(--sheet);overflow-wrap:anywhere}
+.extension-card .text-link{min-height:35px}
+.extension-card details{padding:.35rem 0}
+.extension-card :is(ul,ol){padding-inline-start:1.2rem}
+.extension-card p.muted{font-size:.88rem}
+.extension-filter-note{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .7rem;margin-bottom:.75rem}
+.extension-filter-note .notice{margin:0}
+.extension-filter-note button{min-height:44px;padding:.35rem .7rem;border:1px solid var(--rule);background:var(--sheet)}
+.extension-filter-note button:disabled{color:var(--muted)}
+#beyond-cards{scroll-margin-top:calc(var(--nav-height) + .7rem)}
+#extension-overview .text-link{margin-inline-end:1.35rem}
+@media(min-width:1191px) and (max-width:1370px){
+ .masthead nav{gap:.75rem}
+ .masthead nav a{font-size:.8rem}
+}
+@media(max-width:900px){
+ .extension-cloud-pair{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:740px){
+ .extension-three{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:650px){
+ .extension-flow,.extension-status-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .extension-controls label{width:100%}
+}
+@media(max-width:520px){
+ .extension-cloud-pair .extension-cloud-box{padding-inline:.6rem}
+ .extension-cloud-pair .word-cloud{height:780px}
+ .extension-cloud-pair[data-top="10"] .word-cloud{height:415px}
+ .extension-cloud-pair[data-top="20"] .word-cloud{height:535px}
+ .extension-cloud-pair[data-top="50"] .word-cloud{height:1080px}
+}

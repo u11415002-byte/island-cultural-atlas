@@ -1,0 +1,12 @@
+
+:root {
+ --paper:#f5f0e6; --sheet:#fcf9f2; --alternate:#ece6d9; --ink:#292b29; --indigo:#344d67; --red:#a94d40; --green:#587567; --gold:#b89a62; --violet:#8d829f;
+ --muted:#575b54; --rule:#c6bcaa; --hover:#243b50; --focus:#145485; --disabled:#665e52; --warn:#654710; --error:#8d3128; --missing:#535751;
+ --cluster-1:#236878; --cluster-2:#995d3b; --cluster-3:#515d31; --cluster-4:#775786; --cluster-5:#97535e;
+ --serif:"Noto Serif TC","Songti TC","PMingLiU","Microsoft JhengHei",serif;
+ --sans:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif;
+ --display:"Cormorant Garamond",Georgia,serif; --numbers:Inter,system-ui,sans-serif;
+ --t-hero:clamp(3rem,7.1vw,7rem); --t-section:clamp(2.4rem,5vw,5rem); --t-sub:clamp(1.22rem,2vw,1.65rem); --t-body:1rem; --t-small:.85rem;
+ --gutter:clamp(1.25rem,5vw,5rem); --gap:clamp(1.25rem,4vw,4rem); --section-pad:clamp(4rem,8vw,8rem);
+ --duration:180ms; --shadow:0 8px 22px #282b2915; --nav-height:76px;
+}
